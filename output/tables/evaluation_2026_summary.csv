@@ -1,0 +1,2 @@
+anchor,first_return,last_observation,requested_through,trading_observations,horizon_fraction,label,mae_vs_annual,rmse_vs_annual,mae_vs_elapsed_proxy,rmse_vs_elapsed_proxy,pearson,spearman,correct_directions,correct_rank_pairs,rank_pairs,assets,freeze_sha256,usd_change_in_eur
+2025-12-31,2026-01-02,2026-12-16,2026-12-16,238,0.958904109589041,2026 YTD,0.04316809744979015,0.06076794549353992,0.040751328058299466,0.058794830306504106,0.5750487692934448,0.6904761904761906,6,21,28,8,a6f9cacb7f910eed9a3582ad7a6f9947b704d752cf0f2f567a9c3c679a103303,0.09179343154109576

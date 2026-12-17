@@ -1,0 +1,20 @@
+assets:
+  us_equity: [0.10, 0.50]
+  europe_equity: [0.10, 0.35]
+  emea_equity: [0.05, 0.25]
+  us_sovereign: [0.05, 0.20]
+  us_corporate: [0.05, 0.20]
+  emu_sovereign: [0.05, 0.20]
+  emu_corporate: [0.05, 0.20]
+  gold: [0.05, 0.15]
+groups:
+  Equities:
+    assets: [us_equity, europe_equity, emea_equity]
+    limits: [0.40, 0.70]
+  Bonds:
+    assets: [us_sovereign, us_corporate, emu_sovereign, emu_corporate]
+    limits: [0.25, 0.55]
+  Gold:
+    assets: [gold]
+    limits: [0.05, 0.15]
+reference: [0.25, 0.15, 0.10, 0.10, 0.10, 0.10, 0.10, 0.10]

@@ -1,0 +1,7 @@
+section,checks_passed
+Return and risk inputs,"37 EUR return bridges, eight median forecasts and covariance reconciliation"
+Construction,"96 allocation checks, Euler contributions and 44 independent frontier certificates"
+Scenarios,11 shocks applied to 8 portfolios
+Pre-2026 history,"Three fixed allocations, 96 walk-forward decision dates and 12 strategy-cost combinations"
+Simulations and sensitivities,"Recreated 20 summaries at 50,000 paths per model and checked the Gaussian analytical mean"
+2026 evaluation,"16 portfolio replays, linked contributions and eight provisional forecast errors"

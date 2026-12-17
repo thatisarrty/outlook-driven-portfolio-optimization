@@ -1,0 +1,100 @@
+Soft landing:
+  rationale: Median outlook portfolio with baseline earnings, valuation, yield and FX assumptions
+  source: Eligible institutional forecasts
+AI productivity boom:
+  equity_eps: [0.05, 0.045, 0.03]
+  equity_pe: [0.05, 0.06, 0.045]
+  sp500_scenario: bull
+  treasury_change: 0.0030
+  bund_change: 0.0025
+  credit_change: [-0.0025, -0.0020]
+  sovereign_spread_change: -0.001
+  usd_change: 0.02
+  gold_change: -0.07
+  rationale: KKR bull index target with broader earnings gains and tighter risk premia
+  source: KKR PDF p56; Vanguard pp3–4. All other shocks are research assumptions.
+Disinflationary recession:
+  equity_eps: [-0.12, -0.13, -0.14]
+  equity_pe: [-0.10, -0.13, -0.15]
+  sp500_scenario: bear
+  treasury_scenario: disinflationary recession
+  bund_scenario: disinflationary recession
+  credit_change: [0.012, 0.010]
+  sovereign_spread_change: 0.0035
+  usd_change: 0.06
+  gold_change: 0.06
+  rationale: Weaker growth and falling yields alongside wider corporate spreads
+  source: KKR PDF p56 bear equity target and ING PDF p56 rate ranges. Other shocks are research assumptions.
+Sticky inflation and stagflation:
+  equity_eps: [-0.08, -0.08, -0.10]
+  equity_pe: [-0.12, -0.14, -0.15]
+  treasury_change: 0.0085
+  bund_change: 0.0075
+  credit_change: [0.008, 0.008]
+  sovereign_spread_change: 0.0040
+  usd_change: 0.03
+  gold_change: 0.09
+  rationale: Earnings and real rates pressure equities while duration and spread losses reinforce
+  source: KKR PDF pp31 and 61; Crédit Agricole PDF p42. Shock magnitudes are research assumptions.
+US fiscal and Treasury shock:
+  equity_eps: [-0.025, -0.025, -0.045]
+  equity_pe: [-0.12, -0.07, -0.08]
+  treasury_scenario: fiscal credibility shock
+  bund_scenario: fiscal credibility shock
+  credit_change: [0.0065, 0.0045]
+  sovereign_spread_change: 0.003
+  usd_change: -0.06
+  gold_change: 0.10
+  rationale: Higher US term premium and weaker dollar under policy credibility stress
+  source: ING PDF pp54 and 56–57 rate levels and broad USD magnitude. Remaining shocks are research assumptions.
+European fiscal upside:
+  equity_eps: [0.005, 0.060, 0.040]
+  equity_pe: [0.00, 0.055, 0.040]
+  treasury_change: 0.001
+  bund_change: 0.005
+  credit_change: [-0.001, -0.0035]
+  sovereign_spread_change: -0.0015
+  usd_change: -0.03
+  gold_change: -0.02
+  rationale: European public investment improves earnings and credit conditions while Bund yields rise
+  source: ING PDF p47; BNP PDF pp7–9. Shock magnitudes are research assumptions.
+USD appreciation:
+  usd_change: 0.06
+  rationale: USD exposure rises 6% in EUR terms with local asset returns held fixed
+  source: Symmetric research sensitivity using scale informed by ING PDF p54
+USD depreciation:
+  usd_change: -0.06
+  rationale: USD exposure falls 6% in EUR terms with local asset returns held fixed
+  source: Research sensitivity using the magnitude of the ING PDF p54 broad USD downside case
+Hypothetical joint equity and bond selloff:
+  equity_eps: [-0.12, -0.15, -0.17]
+  equity_pe: [-0.22, -0.21, -0.23]
+  treasury_change: 0.020
+  bund_change: 0.0175
+  credit_change: [0.020, 0.020]
+  sovereign_spread_change: 0.008
+  usd_change: -0.07
+  gold_change: -0.10
+  rationale: Inflation or funding stress causes joint losses at the portfolio horizon
+  source: Hypothetical research stress. All magnitudes are assumptions.
+Hypothetical EMEA valuation shock:
+  equity_eps: [-0.02, -0.03, -0.20]
+  equity_pe: [-0.05, -0.06, -0.30]
+  treasury_change: -0.003
+  bund_change: -0.002
+  credit_change: [0.005, 0.004]
+  usd_change: 0.03
+  gold_change: 0.05
+  rationale: Severe regional earnings miss and derating with limited global contagion
+  source: Hypothetical research stress. All magnitudes are assumptions.
+Hypothetical credit and dollar shock:
+  equity_eps: [-0.06, -0.08, -0.10]
+  equity_pe: [-0.12, -0.13, -0.15]
+  treasury_change: 0.0125
+  bund_change: 0.0075
+  credit_change: [0.0275, 0.025]
+  sovereign_spread_change: 0.006
+  usd_change: -0.10
+  gold_change: 0.05
+  rationale: Credit spreads gap wider alongside higher term premium and a weaker dollar
+  source: Hypothetical research stress. All magnitudes are assumptions.

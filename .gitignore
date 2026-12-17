@@ -1,0 +1,16 @@
+.deps/
+.pdfdeps/
+.venv/
+__pycache__/
+.pytest_cache/
+.mpl-cache/
+*.egg-info/
+.env*
+research/outlooks/
+outlooks/
+data/raw/
+data/processed/
+data/external/
+data/metadata/
+/runs/
+*.ipynb_checkpoints/

@@ -1,0 +1,7 @@
+case,eps_growth,exit_pe,dividend,terminal_eurusd,expected_eur_return
+Baseline,0.17,12.4,0.032,1.2,0.17695833333333333
+EMEA earnings 7%,0.07,12.4,0.032,1.2,0.07904166666666668
+EMEA exit P/E 10.4x,0.17,10.4,0.032,1.2,-0.007819892473118206
+EMEA dividend minus 1 pp,0.17,12.4,0.022,1.2,0.16716666666666669
+EMEA EUR rises 5% vs USD,0.17,12.4,0.032,1.26,0.12091269841269847
+EMEA combined downside,0.07,10.4,0.022,1.26,-0.1426049667178697

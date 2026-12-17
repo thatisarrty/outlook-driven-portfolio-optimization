@@ -1,0 +1,27 @@
+id|page|instrument|scenario|horizon|unit|value|low|high|probability|evidence
+KKR|56|S&P 500|bear|2026 YE|index points|6030|||0.20|Exhibit 96
+KKR|56|S&P 500|base|2026 YE|index points|7600|||0.60|Exhibit 96
+KKR|56|S&P 500|bull|2026 YE|index points|8530|||0.20|Exhibit 96
+KKR|56|S&P 500 EPS|bear|2026 CY|USD/share|268|||0.20|Exhibit 96
+KKR|56|S&P 500 EPS|base|2026 CY|USD/share|303|||0.60|Exhibit 96
+KKR|56|S&P 500 EPS|bull|2026 CY|USD/share|318|||0.20|Exhibit 96
+KKR|31|US real GDP|low|2026 CY|%|1.0|||0.20|Marginal growth probability
+KKR|31|US real GDP|base|2026 CY|%|2.3|||0.60|Marginal growth probability
+KKR|31|US real GDP|high|2026 CY|%|3.0|||0.20|Marginal growth probability
+KKR|31|Eurozone real GDP|low|2026 CY|%|0.6|||0.20|Marginal growth probability
+KKR|31|Eurozone real GDP|base|2026 CY|%|1.1|||0.60|Marginal growth probability
+KKR|31|Eurozone real GDP|high|2026 CY|%|1.6|||0.20|Marginal growth probability
+KKR|61|UST 10Y|low|2026 YE|%|3.0|||0.20|Marginal yield probability
+KKR|61|UST 10Y|base|2026 YE|%|4.25|||0.60|Marginal yield probability
+KKR|61|UST 10Y|high|2026 YE|%|5.0|||0.20|Marginal yield probability
+KKR|61|Bund 10Y|low|2026 YE|%|2.2|||0.20|Marginal yield probability
+KKR|61|Bund 10Y|base|2026 YE|%|3.0|||0.60|Marginal yield probability
+KKR|61|Bund 10Y|high|2026 YE|%|3.5|||0.20|Marginal yield probability
+ING|56|UST 10Y|disinflationary recession|2026 YE|%||3|3.5||Central tendency
+ING|56|Bund 10Y|disinflationary recession|2026 YE|%||2.25|2.5||Likely range
+ING|56|UST 10Y|fiscal credibility shock|2026 YE|%|5||||Fed credibility risk could lift the long end
+ING|57|Bund 10Y|fiscal credibility shock|2026 YE|%||3|3.25||Lower half of 3–3.5 range
+ING|54|USD broad index change|negative US real rates|2026 YE|%||-7|-5||Broad USD magnitude. Direct EUR/USD mapping is a research assumption.
+ING|47|Czech policy rate|German fiscal disappointment|2026 YE|%|3||||Czech National Bank neutral level
+ING|47|Hungary policy change|German fiscal disappointment|2026 YE|bp|-100||||At least 100 bp of cuts
+ING|47|Romania policy change|German fiscal disappointment|2026 YE|bp|-150||||150 bp of cuts

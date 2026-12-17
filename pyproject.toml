@@ -1,0 +1,9 @@
+[project]
+name = "outlook-driven-portfolio-optimization"
+version = "1.0.0"
+description = "Point-in-time 2026 EUR multi-asset portfolio"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

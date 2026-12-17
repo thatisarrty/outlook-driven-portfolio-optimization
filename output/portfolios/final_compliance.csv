@@ -1,0 +1,13 @@
+allocation,minimum,maximum,weight,compliant,binding
+Total,1,1,1,True,equality
+us_equity,0.1,0.5,0.3499999962,True,
+europe_equity,0.1,0.35,0.1,True,minimum
+emea_equity,0.05,0.25,0.25,True,maximum
+us_sovereign,0.05,0.2,0.1,True,
+us_corporate,0.05,0.2,0.05,True,minimum
+emu_sovereign,0.05,0.2,0.05,True,minimum
+emu_corporate,0.05,0.2,0.05,True,minimum
+gold,0.05,0.15,0.05000000384,True,minimum
+Equities,0.4,0.7,0.6999999962,True,maximum
+Bonds,0.25,0.55,0.25,True,minimum
+Gold,0.05,0.15,0.05000000384,True,minimum

@@ -1,0 +1,7 @@
+* text=auto eol=lf
+
+# Preserve the exact bytes used for published input checksums.
+config/*.yaml -text
+research/*.psv -text
+research/source_register.csv -text
+research/preliminary_portfolio.csv -text

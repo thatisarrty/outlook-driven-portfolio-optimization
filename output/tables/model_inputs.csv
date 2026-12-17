@@ -1,0 +1,14 @@
+input,value,observation_date,source,detail
+gold_spot,4307.95,2025-12-31,https://www.sec.gov/Archives/edgar/data/1450923/000199937126004974/sgol-10ka_123125.htm,"LBMA AM auction, abrdn Physical Gold Shares Trust SEC filing"
+treasury_1y,0.0348,2025-12-31,https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2025,"Treasury par curve, 1 year"
+treasury_7y,0.0394,2025-12-31,https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2025,"Treasury par curve, 7 years"
+treasury_10y,0.0418,2025-12-31,https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2025,"Treasury par curve, 10 years"
+bund_10y,0.0285,2025-12-30,https://api.statistiken.bundesbank.de/rest/data/BBSSY/D.REN.EUR.A630.000000WT1010.A?format=csv&lang=en&startPeriod=2025-12-01&endPeriod=2025-12-31,"Bundesbank current 10-year Federal bond, last observation of 2025"
+us_ig_yield,0.0484,2025-12-31,https://fred.stlouisfed.org/data/BAMLC0A0CMEY,ICE BofA US Corporate Index effective yield
+eur_ig_yield,0.031,2025-11-28,DBS.pdf#page=7,DBS PDF p7 European IG market snapshot
+us_ig_spread,0.0079,2025-12-31,https://fred.stlouisfed.org/data/BAMLC0A0CM,ICE BofA US Corporate OAS
+stoxx600,592.19,2025-12-31,https://www.sec.gov/Archives/edgar/data/895421/000183988226058560/ms20099_424b2-40137.htm,STOXX Europe 600 final 2025 close from published index levels
+fx0,1.175,2025-12-31,https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2025-12-31&endPeriod=2025-12-31&format=csvdata,"ECB EUR/USD reference fix, 2:15 PM CET"
+sp500,6845.5,2025-12-31,sp500,Cached source terminal observation
+stoxx50,5796.220215,2025-12-30,stoxx50,Cached source terminal observation
+rf,0.02023689936,2025-12-31,eu1,Cached source terminal observation

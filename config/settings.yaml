@@ -1,0 +1,16 @@
+cutoff: "2025-12-31"
+history_start: "2015-01-01"
+forecast_end: "2026-12-31"
+base_currency: EUR
+seed: 202612
+paths: 50000
+forecast_perturbations: 250
+risk_aversion: 4.0
+uncertainty_aversion: 1.0
+reference_blend: 0.25
+frontier_points: 41
+lookback_weeks: 156
+transaction_cost_bps: 10
+cost_sensitivity_bps: [0, 5, 10, 25]
+simulation_block_weeks: 4
+student_t_df: 5

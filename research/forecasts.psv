@@ -1,0 +1,163 @@
+id|page|variable|region|instrument|horizon|unit|currency|start|value|low|high|evidence
+Amundi|35|gdp|Global|annual average|2026 CY|%||3.3|3.0|||World real GDP
+Amundi|35|gdp|US|annual average|2026 CY|%||1.9|1.9|||Real GDP
+Amundi|35|gdp|Eurozone|annual average|2026 CY|%||1.3|0.9|||Real GDP
+Amundi|35|inflation|US|headline annual average|2026 CY|%||2.9|3.0|||CPI
+Amundi|35|inflation|Eurozone|headline annual average|2026 CY|%||2.1|1.7|||CPI
+Amundi|35|gdp|South Africa|annual average|2026 CY|%||1.2|1.4|||Real GDP
+Amundi|35|gdp|Turkey|annual average|2026 CY|%||3.5|3.0|||Real GDP
+Amundi|35|inflation|South Africa|headline annual average|2026 CY|%||3.3|3.3|||CPI
+Amundi|35|inflation|Turkey|headline annual average|2026 CY|%||35.4|26.1|||CPI
+Amundi|35|policy|US|Fed upper|2026 YE|%|USD|4|3.25|||Upper target range
+Amundi|35|policy|Eurozone|ECB deposit|2026 YE|%|EUR|2|1.5|||Deposit facility
+Amundi|36|sovereign_yield|US|UST 10Y|2026 YE|%|USD|4.1|4.5|||November 17 starting quote
+Amundi|36|sovereign_yield|US|UST 2Y|2026 YE|%|USD|3.6|3.5|||November 17 starting quote
+Amundi|36|sovereign_yield|Germany|Bund 10Y|2026 YE|%|EUR|2.7|2.8|||November 17 starting quote
+Amundi|36|sovereign_yield|Germany|Bund 2Y|2026 YE|%|EUR|2.0|1.6|||November 17 starting quote
+Amundi|36|equity_target|US|MSCI USA|2026 YE|index points||6432||5809|7340|No point target or index currency stated
+Amundi|36|equity_target|Europe|MSCI Europe|2026 YE|index points||2265||2066|2570|No point target or index currency stated
+Amundi|36|equity_target|Eurozone|MSCI EMU|2026 YE|index points||338||310|390|No point target or index currency stated
+Amundi|36|fx|US vs Eurozone|EUR/USD|2026 YE|USD per EUR|USD|1.16|1.19|||November 14 starting quote
+Amundi|36|fx|UK vs Eurozone|EUR/GBP|2026 YE|GBP per EUR|GBP|0.88|0.88|||November 14 starting quote
+Amundi|36|fx|Switzerland vs Eurozone|EUR/CHF|2026 YE|CHF per EUR|CHF|0.93|0.99|||November 14 starting quote
+Amundi|36|fx|Sweden vs Eurozone|EUR/SEK|2026 YE|SEK per EUR|SEK|10.96|10.45|||November 14 starting quote
+Amundi|36|fx|Norway vs Eurozone|EUR/NOK|2026 YE|NOK per EUR|NOK|11.65|10.99|||November 14 starting quote
+Amundi|16|gold_target|Global|Gold spot|2026 unspecified|USD/oz|USD||4200|||Narrative 2026 target without explicit terminal fixing
+CreditAgricole|39|gdp|Global|annual average|2026 CY|%||3.1|3.0|||Table total
+CreditAgricole|39|gdp|US|annual average|2026 CY|%||1.9|2.1|||Real GDP
+CreditAgricole|39|gdp|Eurozone|annual average|2026 CY|%||1.4|1.2|||Real GDP
+CreditAgricole|39|inflation|US|headline annual average|2026 CY|%||2.8|2.8|||CPI
+CreditAgricole|39|inflation|Eurozone|headline annual average|2026 CY|%||2.1|1.8|||HICP
+CreditAgricole|39|gdp|Emerging Europe|annual average|2026 CY|%||2.0|2.3|||Regional mix differs from other CEE aggregates
+CreditAgricole|39|gdp|Africa and Middle East|annual average|2026 CY|%||3.1|3.5|||Country aggregate
+CreditAgricole|39|inflation|Africa and Middle East|headline annual average|2026 CY|%||11.8|9.5|||Country aggregate
+CreditAgricole|39|gdp|South Africa|annual average|2026 CY|%||1.2|1.5|||Real GDP
+CreditAgricole|39|gdp|Saudi Arabia|annual average|2026 CY|%||4.3|4.6|||Real GDP
+CreditAgricole|39|gdp|Turkey|annual average|2026 CY|%||3.4|3.4|||Real GDP
+CreditAgricole|39|gdp|Poland|annual average|2026 CY|%||3.6|3.6|||Real GDP
+CreditAgricole|39|gdp|Czechia|annual average|2026 CY|%||2.4|2.3|||Real GDP
+CreditAgricole|39|gdp|Hungary|annual average|2026 CY|%||0.4|2.3|||Real GDP
+CreditAgricole|39|gdp|Romania|annual average|2026 CY|%||1.0|1.5|||Real GDP
+CreditAgricole|39|gdp|UAE|annual average|2026 CY|%||4.8|5.1|||Real GDP
+CreditAgricole|39|gdp|Egypt|annual average|2026 CY|%||4.4|4.8|||Real GDP
+CreditAgricole|42|policy|US|Fed upper|2026 YE|%|USD|3.75|3.75|||December 18 observed
+CreditAgricole|42|policy|Eurozone|ECB deposit|2026 YE|%|EUR|2|2|||December 18 observed
+CreditAgricole|42|sovereign_yield|US|UST 10Y|2026 YE|%|USD|4.11|4.50|||December 18 observed
+CreditAgricole|42|sovereign_yield|Germany|Bund 10Y|2026 YE|%|EUR|2.85|3|||December 18 observed
+CreditAgricole|42|sovereign_spread|France|OAT 10Y vs Bund|2026 YE|bp|EUR|71|103|||Forecast table in percentage points converted to bp
+CreditAgricole|42|sovereign_spread|Italy|BTP 10Y vs Bund|2026 YE|bp|EUR|65|102|||Forecast table in percentage points converted to bp
+CreditAgricole|42|sovereign_spread|Spain|Spain 10Y vs Bund|2026 YE|bp|EUR|43|63|||Forecast table in percentage points converted to bp
+CreditAgricole|43|fx|US vs Eurozone|EUR/USD|2026 YE|USD per EUR|USD|1.17|1.10|||December 18 observed
+CreditAgricole|43|fx|South Africa|USD/ZAR|2026 YE|ZAR per USD|ZAR|16.71|16.7|||December 18 observed
+CreditAgricole|43|fx|Turkey|USD/TRY|2026 YE|TRY per USD|TRY|42.73|44.80|||December 18 observed
+CreditAgricole|43|fx|Poland|EUR/PLN|2026 YE|PLN per EUR|PLN|4.20|4.18|||December 18 observed
+CreditAgricole|43|fx|Czechia|EUR/CZK|2026 YE|CZK per EUR|CZK|24.37|23.4|||December 18 observed
+CreditAgricole|43|fx|Hungary|EUR/HUF|2026 YE|HUF per EUR|HUF|387|360|||December 18 observed
+CreditAgricole|43|fx|Romania|EUR/RON|2026 YE|RON per EUR|RON|5.09|5.09|||December 18 observed
+CreditAgricole|44|gold_target|Global|Gold spot|2026 Q4 average|USD/oz|USD|4372|4300|||Quarter average. Keep separate from year-end price targets.
+CreditAgricole|44|fiscal_balance|US|government balance|2026 CY|% GDP||-6.1|-6.4|||Public accounts
+CreditAgricole|44|fiscal_balance|Eurozone|government balance|2026 CY|% GDP||-3.0|-3.1|||Public accounts
+CreditAgricole|44|fiscal_balance|Germany|government balance|2026 CY|% GDP||-2.6|-3.5|||Public accounts
+DB|26|gdp|US|annual average|2026 CY|%||1.9|2.1|||Annual GDP. Q4/Q4 forecast separately also 2.1%.
+DB|26|gdp|Eurozone|annual average|2026 CY|%||1.4|1.1|||Annual real GDP
+DB|26|gdp|Global|annual average|2026 CY|%||3.2|3.1|||Annual real GDP
+DB|26|gdp|Germany|annual average|2026 CY|%||0.3|1.2|||Annual real GDP
+DB|26|inflation|US|headline annual average|2026 CY|%||2.8|2.9|||Headline inflation
+DB|26|inflation|Eurozone|headline annual average|2026 CY|%||2.1|2.0|||Headline inflation
+DB|26|fiscal_balance|US|government balance|2026 CY|% GDP||-6.4|-6.6|||Budget balance
+DB|26|fiscal_balance|Eurozone|government balance|2026 CY|% GDP||-3.4|-3.8|||Budget balance
+DB|27|equity_target|US|S&P 500|2026 YE|index points|USD||7500|||December target
+DB|27|equity_target|Europe|STOXX Europe 600|2026 YE|index points|EUR||600|||Broad developed Europe target
+DB|27|equity_target|Eurozone|EURO STOXX 50|2026 YE|index points|EUR||5950|||Eurozone large caps
+DB|27|equity_target|Global EM|MSCI EM|2026 YE|index points|USD||1480|||Global emerging markets separate from EMEA
+DB|27|sovereign_yield|US|UST 2Y|2026 YE|%|USD||3.50|||December target
+DB|27|sovereign_yield|US|UST 10Y|2026 YE|%|USD||4.15|||December target
+DB|27|sovereign_yield|US|UST 30Y|2026 YE|%|USD||4.65|||December target
+DB|27|sovereign_yield|Germany|Bund 2Y|2026 YE|%|EUR||2.0|||December target
+DB|27|sovereign_yield|Germany|Bund 10Y|2026 YE|%|EUR||2.70|||December target
+DB|27|sovereign_yield|Germany|Bund 30Y|2026 YE|%|EUR||3.40|||December target
+DB|27|policy|US|Fed target range|2026 YE|%|USD|||3|3.25|Institution range midpoint used only in compatible transformations
+DB|27|policy|Eurozone|ECB deposit|2026 YE|%|EUR||2|||Deposit facility
+DB|27|credit_spread|US|USD IG|2026 YE|bp|USD||85|||Index spread measure unspecified
+DB|27|credit_spread|Eurozone|EUR IG|2026 YE|bp|EUR||85|||Index spread measure unspecified
+DB|27|gold_target|Global|Gold spot|2026 YE|USD/oz|USD||4500|||USD per troy ounce
+DB|27|fx|US vs Eurozone|EUR/USD|2026 YE|USD per EUR|USD||1.15|||USD per EUR
+DB|27|fx|UK vs Eurozone|EUR/GBP|2026 YE|GBP per EUR|GBP||0.85|||GBP per EUR
+DB|27|fx|Switzerland vs Eurozone|EUR/CHF|2026 YE|CHF per EUR|CHF||0.94|||CHF per EUR
+DBS|7|eps_growth|US|DBS regional equity|2026 CY|%||14.3|13.5|||Bloomberg DBS consensus snapshot November 28
+DBS|7|eps_growth|Europe|DBS regional equity|2026 CY|%||-0.6|9.8|||Bloomberg DBS consensus snapshot November 28
+DBS|7|eps_growth|Emerging EMEA|DBS regional equity|2026 CY|%||9.8|17|||Bloomberg DBS EMEA basket undisclosed. Model map to MSCI EM EMEA is an assumption.
+DBS|7|forward_pe|US|DBS regional equity|2025 Nov snapshot|x||25.8|25.8|||Existing forward multiple
+DBS|7|forward_pe|Europe|DBS regional equity|2025 Nov snapshot|x||16.4|16.4|||Existing forward multiple
+DBS|7|forward_pe|Emerging EMEA|DBS regional equity|2025 Nov snapshot|x||12.4|12.4|||Existing forward multiple
+DBS|7|credit_yield|US|USD IG|2025 Nov snapshot|%|USD|4.8|4.8|||A3/Baa1 average rating. November 28 snapshot
+DBS|7|credit_yield|Eurozone|Europe IG|2025 Nov snapshot|%|EUR|3.1|3.1|||A3/Baa1 average rating. European IG treated as indicative EUR credit carry.
+DBS|7|maturity|US|USD IG|2025 Nov snapshot|years||10.5|10.5|||Average maturity rather than duration
+DBS|7|maturity|Eurozone|Europe IG|2025 Nov snapshot|years||5.2|5.2|||Average maturity rather than duration
+DBS|7|sovereign_yield|US|UST 10Y|2026 YE|%|USD|4|4.05|||Starting snapshot November 28
+DBS|7|sovereign_yield|US|UST 2Y|2026 YE|%|USD|3.5|3.45|||Starting snapshot November 28
+DBS|7|sovereign_yield|Eurozone|Eurozone generic 10Y|2026 YE|%|EUR||2.90|||Country benchmark unspecified. Excluded from Bund consensus.
+DBS|7|sovereign_yield|Eurozone|Eurozone generic 2Y|2026 YE|%|EUR||2.20|||Country benchmark unspecified
+DBS|7|fx|US vs Eurozone|EUR/USD|2026 YE|USD per EUR|USD||1.20|||Year-end forecast
+DBS|7|gdp|US|annual average|2026 CY|%|||1.5|||Real GDP
+DBS|7|gdp|Eurozone|annual average|2026 CY|%|||1.0|||Real GDP
+DBS|7|inflation|US|headline December YoY|2026 YE|%|||2.8|||US CPI end-of-period
+DBS|7|inflation|Eurozone|headline annual average|2026 CY|%|||2.0|||Average CPI
+DBS|7|policy|US|Fed measure unspecified|2026 YE|%|USD||3.5|||Do not pool with upper bound or midpoint
+DBS|7|policy|Eurozone|ECB deposit|2026 YE|%|EUR||2|||Deposit facility
+ING|46|policy|Poland|NBP reference|2026 H1|%|PLN||3.50|||Base call by first half of 2026
+ING|47|policy_change|Hungary|NBH base rate|2026 H2|bp|HUF||-50|||Base call
+ING|47|policy_change|Romania|NBR policy rate|2026 H2|bp|RON||-100|||Base call
+ING|53|policy|US|Fed target range|2026 YE|%|USD|||3.00|3.25|Neutral area in base call
+ING|53|hedging_cost|US vs Eurozone|USD/EUR 3-month rolling|2025 Dec snapshot|% annualized|EUR|2.45|1.85|||Recent versus July. Expected to fall further.
+ING|55|policy|Eurozone|ECB deposit|2026 YE|%|EUR|2|2|||Base case
+ING|55|sovereign_yield|US|UST 10Y|2026 YE|%|USD||4.25|||Explicit year-end estimate. P56 describes 4.25–4.50% regime.
+KKR|31|gdp|US|definition unspecified|2026 CY|%|||2.3|1.0|3.0|Base low and high
+KKR|31|gdp|Eurozone|definition unspecified|2026 CY|%|||1.1|0.6|1.6|Base low and high
+KKR|31|inflation|US|period and measure unspecified|2026 CY|%|||3.0|2.3|4.0|Base low and high
+KKR|31|inflation|Eurozone|period and measure unspecified|2026 CY|%|||1.8|1.5|2.2|Base low and high
+KKR|56|equity_target|US|S&P 500|2026 YE|index points|USD|7000|7600|6030|8530|Start is KKR estimate of 2025 close. Base and explicit scenario endpoints.
+KKR|56|eps_level|US|S&P 500|2026 CY|USD/share|USD|273|303|268|318|Base and scenario EPS
+KKR|56|target_pe|US|S&P 500 on 2027 EPS|2026 YE|x|||22.7|21|23.8|Base and scenario terminal multiples
+KKR|61|sovereign_yield|US|UST 10Y|2026 YE|%|USD||4.25|3|5|Separate marginal rate probabilities
+KKR|61|sovereign_yield|Germany|Bund 10Y|2026 YE|%|EUR||3|2.20|3.50|Euro area in exhibit. Text on p65 specifies 10-year Bund.
+KKR|61|policy|US|Fed midpoint|2026 YE|%|USD||3.125|||Target range midpoint
+Mizuhi|7|gdp|Global|annual average|2026 CY|%||3.4|3.2|||PPP weighted
+Mizuhi|7|gdp|US|annual average|2026 CY|%||2.1|2.1|||Translated from Japanese
+Mizuhi|7|gdp|Eurozone|annual average|2026 CY|%||1.4|1.5|||Translated from Japanese
+UBS|59|gdp|US|annual average|2026 CY|%||1.9|1.7|||Macro table as of 12 November
+UBS|59|gdp|Eurozone|annual average|2026 CY|%||1.4|1.1|||Macro table as of 12 November
+UBS|59|gdp|Global|annual average|2026 CY|%||3.2|3.1|||Macro table as of 12 November
+UBS|59|inflation|US|headline annual average|2026 CY|%||2.8|3.0|||Macro table as of 12 November
+UBS|59|inflation|Eurozone|headline annual average|2026 CY|%||2.1|1.8|||Macro table as of 12 November
+UBS|60|equity_target|US|S&P 500|2026 YE|index points|USD|6851|7700|||November 12 spot
+UBS|60|equity_target|Eurozone|EURO STOXX 50|2026 YE|index points|EUR|5787|6200|||November 12 spot
+UBS|60|equity_target|UK|FTSE 100|2026 YE|index points|GBP|9911|10000|||November 12 spot
+UBS|60|equity_target|Switzerland|SMI|2026 YE|index points|CHF|12794|13600|||November 12 spot
+UBS|60|equity_target|Global EM|MSCI EM|2026 YE|index points|USD|1408|1560|||Global emerging markets separate from EMEA
+UBS|60|fx|US vs Eurozone|EUR/USD|2026 YE|USD per EUR|USD|1.16|1.20|||November 12 spot
+UBS|60|fx|Switzerland vs Eurozone|EUR/CHF|2026 YE|CHF per EUR|CHF|0.92|0.95|||November 12 spot
+UBS|60|policy|US|Fed measure unspecified|2026 YE|%|USD|3.87|3.33|||Displayed precision retained
+UBS|60|policy|Eurozone|ECB deposit|2026 YE|%|EUR|2|2|||Deposit facility
+UBS|60|sovereign_yield|US|UST 10Y|2026 YE|%|USD|4.07|3.75|||November 12 starting quote
+UBS|60|sovereign_yield|Germany|Bund 10Y|2026 YE|%|EUR|2.64|2.25|||November 12 starting quote
+UBS|60|gold_target|Global|Gold spot|2026 YE|USD/oz|USD|4214|4300|||November 12 starting quote
+Vanguard|2|gdp|US|Q4/Q4|2026 YE|%|||2.25|||Fourth-quarter year-on-year
+Vanguard|2|gdp|Eurozone|annual average|2026 CY|%|||1.2|||Annual real GDP
+Vanguard|2|inflation|US|core PCE Q4/Q4|2026 YE|%|||2.6|||Core PCE
+Vanguard|2|inflation|Eurozone|core CPI Q4/Q4|2026 YE|%|||1.8|||Core CPI
+Vanguard|2|policy|US|Fed upper|2026 YE|%|USD||3.5|||Latest supplied 10 December forecast
+Vanguard|2|policy|Eurozone|ECB deposit|2026 YE|%|EUR||2|||Deposit facility
+WellsFargo|4|gdp|US|annual average|2026 CY|%||2.3|2.4|||Starting reading is Q2 2025 and convention differs for start
+WellsFargo|4|gdp|Eurozone|annual average|2026 CY|%||1.4|0.9|||Starting reading is Q3 2025
+WellsFargo|4|gdp|Global|annual average|2026 CY|%||3.6|2.5|||Weighted DM and EM forecasts
+WellsFargo|4|inflation|US|headline December YoY|2026 YE|%||3|2.8|||Starting observation September 2025
+WellsFargo|4|inflation|Eurozone|headline December YoY|2026 YE|%||2.1|1.8|||Starting observation October 2025
+WellsFargo|4|equity_target|US|S&P 500|2026 YE|index points|USD|6849||7400|7600|Range midpoint is modeling transformation
+WellsFargo|4|eps_level|US|S&P 500|2026 CY|USD/share|USD|274|300|||Start is 2025 year-end consensus as of November 28
+WellsFargo|4|equity_target|Global EM|MSCI EM|2026 YE|index points|USD|1367||1350|1550|Not mapped to any EMEA exposure
+WellsFargo|5|sovereign_yield|US|UST 10Y|2026 YE|%|USD|4.01||4.00|4.50|Target range
+WellsFargo|5|sovereign_yield|US|UST 30Y|2026 YE|%|USD|4.66||4.50|5.00|Target range
+WellsFargo|5|policy|US|Fed target range|2026 YE|%|USD|||3|3.25|Target range
+WellsFargo|5|gold_target|Global|Gold spot|2026 YE|USD/oz|USD|4239||4500|4700|Target range
+WellsFargo|5|fx|US vs Eurozone|EUR/USD|2026 YE|USD per EUR|USD|1.16||1.10|1.14|Target range

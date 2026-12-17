@@ -1,0 +1,145 @@
+implementation,portfolio,asset,contribution
+month_end,Reference,us_equity,0.03113409913873364
+month_end,Reference,europe_equity,0.014443992580167896
+month_end,Reference,emea_equity,0.010871014144556705
+month_end,Reference,us_sovereign,0.008679980037450043
+month_end,Reference,us_corporate,0.007732413446604093
+month_end,Reference,emu_sovereign,-0.00033956917934690057
+month_end,Reference,emu_corporate,0.0007331316355633083
+month_end,Reference,gold,-0.006302234114264165
+month_end,Reference,transaction_cost,-0.00012375268942835607
+month_end,Minimum variance,us_equity,0.01755707628540982
+month_end,Minimum variance,europe_equity,0.011236335713667998
+month_end,Minimum variance,emea_equity,0.015197805202322
+month_end,Minimum variance,us_sovereign,0.008512970879705619
+month_end,Minimum variance,us_corporate,0.003792802820966548
+month_end,Minimum variance,emu_sovereign,-0.0006765825597524076
+month_end,Minimum variance,emu_corporate,0.0014497883517473691
+month_end,Minimum variance,gold,-0.002957968224408156
+month_end,Minimum variance,transaction_cost,-9.797942599381701e-05
+month_end,Maximum return,us_equity,0.043459161919931114
+month_end,Maximum return,europe_equity,0.009641706233413925
+month_end,Maximum return,emea_equity,0.02735048435794525
+month_end,Maximum return,us_sovereign,0.004460646955035675
+month_end,Maximum return,us_corporate,0.007928656143760836
+month_end,Maximum return,emu_sovereign,-0.00015709705999438015
+month_end,Maximum return,emu_corporate,0.0003751502327802869
+month_end,Maximum return,gold,-0.0032454976181424946
+month_end,Maximum return,transaction_cost,-0.00012511709707534326
+month_end,Maximum Sharpe,us_equity,0.014915456418519244
+month_end,Maximum Sharpe,europe_equity,0.009576708928602969
+month_end,Maximum Sharpe,emea_equity,0.026747002633861323
+month_end,Maximum Sharpe,us_sovereign,0.01196008267712579
+month_end,Maximum Sharpe,us_corporate,0.0038321424287534878
+month_end,Maximum Sharpe,emu_sovereign,-0.0007019356746974159
+month_end,Maximum Sharpe,emu_corporate,0.0003533971774069319
+month_end,Maximum Sharpe,gold,-0.00605657413182374
+month_end,Maximum Sharpe,transaction_cost,-0.0001264799914181017
+month_end,Robust,us_equity,0.04733549113874694
+month_end,Robust,europe_equity,0.009647105727902356
+month_end,Robust,emea_equity,0.023988228704000154
+month_end,Robust,us_sovereign,0.008930852750551126
+month_end,Robust,us_corporate,0.003968306064397393
+month_end,Robust,emu_sovereign,-0.00015379852924545982
+month_end,Robust,emu_corporate,0.0003781295168830117
+month_end,Robust,gold,-0.0032568122870605953
+month_end,Robust,transaction_cost,-0.000123911493109338
+month_end,Preliminary,us_equity,0.04329619650463933
+month_end,Preliminary,europe_equity,0.010848135772499308
+month_end,Preliminary,emea_equity,0.02068658996107367
+month_end,Preliminary,us_sovereign,0.008867794286406553
+month_end,Preliminary,us_corporate,0.004928304258258541
+month_end,Preliminary,emu_sovereign,-0.00019729034540754624
+month_end,Preliminary,emu_corporate,0.0004690169558872742
+month_end,Preliminary,gold,-0.0040378813474514046
+month_end,Preliminary,transaction_cost,-0.00012402963156016102
+month_end,Matched preliminary return,us_equity,0.029909340445217307
+month_end,Matched preliminary return,europe_equity,0.009628834547783346
+month_end,Matched preliminary return,emea_equity,0.02684491086344214
+month_end,Matched preliminary return,us_sovereign,0.010675699976514352
+month_end,Matched preliminary return,us_corporate,0.003918054089903939
+month_end,Matched preliminary return,emu_sovereign,-0.00018019511992365344
+month_end,Matched preliminary return,emu_corporate,0.00035798558568326096
+month_end,Matched preliminary return,gold,-0.009111734823519636
+month_end,Matched preliminary return,transaction_cost,-0.00014637940059150664
+month_end,Final,us_equity,0.043453585380944
+month_end,Final,europe_equity,0.009636569394457955
+month_end,Final,emea_equity,0.027348127100066014
+month_end,Final,us_sovereign,0.00892055834749196
+month_end,Final,us_corporate,0.003964360846682198
+month_end,Final,emu_sovereign,-0.00015703576777690372
+month_end,Final,emu_corporate,0.00037512605996819603
+month_end,Final,gold,-0.0032450364627819904
+month_end,Final,transaction_cost,-0.00012569451923527734
+buy_and_hold,Reference,us_equity,0.030820535832795662
+buy_and_hold,Reference,europe_equity,0.014292528254246215
+buy_and_hold,Reference,emea_equity,0.010432523065626198
+buy_and_hold,Reference,us_sovereign,0.00810407097247405
+buy_and_hold,Reference,us_corporate,0.007246715860549296
+buy_and_hold,Reference,emu_sovereign,-0.0003503633850287551
+buy_and_hold,Reference,emu_corporate,0.0007378324124507465
+buy_and_hold,Reference,gold,-0.00755332276993137
+buy_and_hold,Reference,transaction_cost,0.0
+buy_and_hold,Minimum variance,us_equity,0.01753987282826408
+buy_and_hold,Minimum variance,europe_equity,0.011171602865216602
+buy_and_hold,Minimum variance,emea_equity,0.014655593485564083
+buy_and_hold,Minimum variance,us_sovereign,0.008104070972474054
+buy_and_hold,Minimum variance,us_corporate,0.0036233579302746436
+buy_and_hold,Minimum variance,emu_sovereign,-0.000700726770057507
+buy_and_hold,Minimum variance,emu_corporate,0.0014756648249014924
+buy_and_hold,Minimum variance,gold,-0.0037766613849656693
+buy_and_hold,Minimum variance,transaction_cost,0.0
+buy_and_hold,Maximum return,us_equity,0.04314875016591388
+buy_and_hold,Maximum return,europe_equity,0.009528352169497467
+buy_and_hold,Maximum return,emea_equity,0.026081307664065464
+buy_and_hold,Maximum return,us_sovereign,0.004052035486237023
+buy_and_hold,Maximum return,us_corporate,0.007246715860549285
+buy_and_hold,Maximum return,emu_sovereign,-0.00017518169251437598
+buy_and_hold,Maximum return,emu_corporate,0.00036891620622537413
+buy_and_hold,Maximum return,gold,-0.0037766613849656624
+buy_and_hold,Maximum return,transaction_cost,0.0
+buy_and_hold,Maximum Sharpe,us_equity,0.014776935003156935
+buy_and_hold,Maximum Sharpe,europe_equity,0.009528352169497484
+buy_and_hold,Maximum Sharpe,emea_equity,0.026081307664065457
+buy_and_hold,Maximum Sharpe,us_sovereign,0.011276997954497986
+buy_and_hold,Maximum Sharpe,us_corporate,0.003623357930274654
+buy_and_hold,Maximum Sharpe,emu_sovereign,-0.0006737266489624705
+buy_and_hold,Maximum Sharpe,emu_corporate,0.00036891620622537326
+buy_and_hold,Maximum Sharpe,gold,-0.0074544741498988095
+buy_and_hold,Maximum Sharpe,transaction_cost,0.0
+buy_and_hold,Robust,us_equity,0.047016056084732326
+buy_and_hold,Robust,europe_equity,0.009528352169497482
+buy_and_hold,Robust,emea_equity,0.0228086716512796
+buy_and_hold,Robust,us_sovereign,0.008104070972474016
+buy_and_hold,Robust,us_corporate,0.0036233579302746444
+buy_and_hold,Robust,emu_sovereign,-0.00017518169251437717
+buy_and_hold,Robust,emu_corporate,0.00036891620622537294
+buy_and_hold,Robust,gold,-0.00377666138496567
+buy_and_hold,Robust,transaction_cost,0.0
+buy_and_hold,Preliminary,us_equity,0.04296717602129464
+buy_and_hold,Preliminary,europe_equity,0.010719396190684665
+buy_and_hold,Preliminary,emea_equity,0.019714634505250007
+buy_and_hold,Preliminary,us_sovereign,0.008104070972474044
+buy_and_hold,Preliminary,us_corporate,0.004529197412843307
+buy_and_hold,Preliminary,emu_sovereign,-0.00021897711564296957
+buy_and_hold,Preliminary,emu_corporate,0.0004611452577817164
+buy_and_hold,Preliminary,gold,-0.004720826731207108
+buy_and_hold,Preliminary,transaction_cost,0.0
+buy_and_hold,Matched preliminary return,us_equity,0.029397642289036446
+buy_and_hold,Matched preliminary return,europe_equity,0.009528352169497475
+buy_and_hold,Matched preliminary return,emea_equity,0.026081307664065478
+buy_and_hold,Matched preliminary return,us_sovereign,0.009840275778236176
+buy_and_hold,Matched preliminary return,us_corporate,0.003623357930274643
+buy_and_hold,Matched preliminary return,emu_sovereign,-0.0001751816925143777
+buy_and_hold,Matched preliminary return,emu_corporate,0.0003689162062253736
+buy_and_hold,Matched preliminary return,gold,-0.01058355764612022
+buy_and_hold,Matched preliminary return,transaction_cost,0.0
+buy_and_hold,Final,us_equity,0.04314874969220359
+buy_and_hold,Final,europe_equity,0.009528352169497482
+buy_and_hold,Final,emea_equity,0.026081307664065453
+buy_and_hold,Final,us_sovereign,0.008104070972474033
+buy_and_hold,Final,us_corporate,0.003623357930274641
+buy_and_hold,Final,emu_sovereign,-0.00017518169251437674
+buy_and_hold,Final,emu_corporate,0.0003689162062253728
+buy_and_hold,Final,gold,-0.0037766616752012943
+buy_and_hold,Final,transaction_cost,0.0

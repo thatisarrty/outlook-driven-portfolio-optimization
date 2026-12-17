@@ -1,0 +1,7 @@
+# Institutional market outlook
+
+The eligible outlooks generally describe resilient growth in 2026 despite trade and fiscal uncertainty. US price targets and earnings forecasts imply further upside, while the KKR and Vanguard research makes AI-linked concentration and valuation risk visible. BNP Paribas AM and Mizuho discuss European public investment and fiscal expansion. Invesco highlights relative valuation support outside the US. DBS provides the only model-eligible EMEA-wide earnings estimate in the ledger. The reported 17% calendar EPS growth and 12.4× starting forward P/E inform a valuation-sensitive return bridge.
+
+The eligible reports describe eventual Fed easing, with disagreement about the endpoint and its effects on US long yields. UBS's lower-yield view contrasts with higher US yields from Amundi and Crédit Agricole. Investment-grade credit starts with positive carry and relatively tight spreads. Gold has support from continued official-sector demand in the DBS and Amundi narratives. Published EUR/USD forecasts vary enough to matter to a EUR investor, particularly across US stocks and bonds, gold and the USD-based EMEA forecast bridge.
+
+The [source register](source_register.csv) records original titles, dates, eligibility and edition notes. The [expanded register](../output/tables/source_register.csv) lists the curated pages and variables for each institution. The original source documents are excluded from the public repository.

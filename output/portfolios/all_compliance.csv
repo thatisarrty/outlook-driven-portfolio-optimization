@@ -1,0 +1,97 @@
+portfolio,allocation,minimum,maximum,weight,compliant,binding
+Reference,Total,1,1,1,True,equality
+Reference,us_equity,0.1,0.5,0.25,True,
+Reference,europe_equity,0.1,0.35,0.15,True,
+Reference,emea_equity,0.05,0.25,0.1,True,
+Reference,us_sovereign,0.05,0.2,0.1,True,
+Reference,us_corporate,0.05,0.2,0.1,True,
+Reference,emu_sovereign,0.05,0.2,0.1,True,
+Reference,emu_corporate,0.05,0.2,0.1,True,
+Reference,gold,0.05,0.15,0.1,True,
+Reference,Equities,0.4,0.7,0.5,True,
+Reference,Bonds,0.25,0.55,0.4,True,
+Reference,Gold,0.05,0.15,0.1,True,
+Minimum variance,Total,1,1,1,True,equality
+Minimum variance,us_equity,0.1,0.5,0.1422742366,True,
+Minimum variance,europe_equity,0.1,0.35,0.1172459064,True,
+Minimum variance,emea_equity,0.05,0.25,0.140479857,True,
+Minimum variance,us_sovereign,0.05,0.2,0.1,True,
+Minimum variance,us_corporate,0.05,0.2,0.05,True,minimum
+Minimum variance,emu_sovereign,0.05,0.2,0.2,True,maximum
+Minimum variance,emu_corporate,0.05,0.2,0.2,True,maximum
+Minimum variance,gold,0.05,0.15,0.05,True,minimum
+Minimum variance,Equities,0.4,0.7,0.4,True,minimum
+Minimum variance,Bonds,0.25,0.55,0.55,True,maximum
+Minimum variance,Gold,0.05,0.15,0.05,True,minimum
+Maximum return,Total,1,1,1,True,equality
+Maximum return,us_equity,0.1,0.5,0.35,True,
+Maximum return,europe_equity,0.1,0.35,0.1,True,minimum
+Maximum return,emea_equity,0.05,0.25,0.25,True,maximum
+Maximum return,us_sovereign,0.05,0.2,0.05,True,minimum
+Maximum return,us_corporate,0.05,0.2,0.1,True,
+Maximum return,emu_sovereign,0.05,0.2,0.05,True,minimum
+Maximum return,emu_corporate,0.05,0.2,0.05,True,minimum
+Maximum return,gold,0.05,0.15,0.05,True,minimum
+Maximum return,Equities,0.4,0.7,0.7,True,maximum
+Maximum return,Bonds,0.25,0.55,0.25,True,minimum
+Maximum return,Gold,0.05,0.15,0.05,True,minimum
+Maximum Sharpe,Total,1,1,1,True,equality
+Maximum Sharpe,us_equity,0.1,0.5,0.119862736,True,
+Maximum Sharpe,europe_equity,0.1,0.35,0.1,True,minimum
+Maximum Sharpe,emea_equity,0.05,0.25,0.25,True,maximum
+Maximum Sharpe,us_sovereign,0.05,0.2,0.1391522605,True,
+Maximum Sharpe,us_corporate,0.05,0.2,0.05,True,minimum
+Maximum Sharpe,emu_sovereign,0.05,0.2,0.1922936807,True,
+Maximum Sharpe,emu_corporate,0.05,0.2,0.05,True,minimum
+Maximum Sharpe,gold,0.05,0.15,0.09869132271,True,
+Maximum Sharpe,Equities,0.4,0.7,0.469862736,True,
+Maximum Sharpe,Bonds,0.25,0.55,0.4314459413,True,
+Maximum Sharpe,Gold,0.05,0.15,0.09869132271,True,
+Robust,Total,1,1,1,True,equality
+Robust,us_equity,0.1,0.5,0.3813695545,True,
+Robust,europe_equity,0.1,0.35,0.1,True,minimum
+Robust,emea_equity,0.05,0.25,0.2186304455,True,
+Robust,us_sovereign,0.05,0.2,0.1,True,
+Robust,us_corporate,0.05,0.2,0.05,True,minimum
+Robust,emu_sovereign,0.05,0.2,0.05,True,minimum
+Robust,emu_corporate,0.05,0.2,0.05,True,minimum
+Robust,gold,0.05,0.15,0.05,True,minimum
+Robust,Equities,0.4,0.7,0.7,True,maximum
+Robust,Bonds,0.25,0.55,0.25,True,minimum
+Robust,Gold,0.05,0.15,0.05,True,minimum
+Preliminary,Total,1,1,1,True,equality
+Preliminary,us_equity,0.1,0.5,0.3485271659,True,
+Preliminary,europe_equity,0.1,0.35,0.1125,True,
+Preliminary,emea_equity,0.05,0.25,0.1889728341,True,
+Preliminary,us_sovereign,0.05,0.2,0.1,True,
+Preliminary,us_corporate,0.05,0.2,0.0625,True,
+Preliminary,emu_sovereign,0.05,0.2,0.0625,True,
+Preliminary,emu_corporate,0.05,0.2,0.0625,True,
+Preliminary,gold,0.05,0.15,0.0625,True,
+Preliminary,Equities,0.4,0.7,0.65,True,
+Preliminary,Bonds,0.25,0.55,0.2875,True,
+Preliminary,Gold,0.05,0.15,0.0625,True,
+Matched preliminary return,Total,1,1,1,True,equality
+Matched preliminary return,us_equity,0.1,0.5,0.2384582349,True,
+Matched preliminary return,europe_equity,0.1,0.35,0.1,True,minimum
+Matched preliminary return,emea_equity,0.05,0.25,0.25,True,maximum
+Matched preliminary return,us_sovereign,0.05,0.2,0.1214238598,True,
+Matched preliminary return,us_corporate,0.05,0.2,0.05,True,minimum
+Matched preliminary return,emu_sovereign,0.05,0.2,0.05,True,minimum
+Matched preliminary return,emu_corporate,0.05,0.2,0.05,True,minimum
+Matched preliminary return,gold,0.05,0.15,0.1401179053,True,
+Matched preliminary return,Equities,0.4,0.7,0.5884582349,True,
+Matched preliminary return,Bonds,0.25,0.55,0.2714238598,True,
+Matched preliminary return,Gold,0.05,0.15,0.1401179053,True,
+Final,Total,1,1,1,True,equality
+Final,us_equity,0.1,0.5,0.3499999962,True,
+Final,europe_equity,0.1,0.35,0.1,True,minimum
+Final,emea_equity,0.05,0.25,0.25,True,maximum
+Final,us_sovereign,0.05,0.2,0.1,True,
+Final,us_corporate,0.05,0.2,0.05,True,minimum
+Final,emu_sovereign,0.05,0.2,0.05,True,minimum
+Final,emu_corporate,0.05,0.2,0.05,True,minimum
+Final,gold,0.05,0.15,0.05000000384,True,minimum
+Final,Equities,0.4,0.7,0.6999999962,True,maximum
+Final,Bonds,0.25,0.55,0.25,True,minimum
+Final,Gold,0.05,0.15,0.05000000384,True,minimum

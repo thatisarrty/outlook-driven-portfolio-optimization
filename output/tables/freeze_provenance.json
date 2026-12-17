@@ -1,0 +1,5 @@
+{
+  "previous_sha256": "39203e126da7e203b70f9c5ec8e07c44e14c5183b9cbf4eac6c0d41c50d32b88",
+  "current_sha256": "a6f9cacb7f910eed9a3582ad7a6f9947b704d752cf0f2f567a9c3c679a103303",
+  "change": "Removed non-model metadata and unused source entries. The frozen financial inputs, portfolio weights, and implementation were verified and retained."
+}

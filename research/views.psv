@@ -1,0 +1,43 @@
+id|page|asset_class|region|conviction|horizon|evidence|limitation
+Amundi|16|gold|Global|1|2026|Central-bank demand and broadening investors support gold as a structural hedge.|Allocation view
+Amundi|33|europe_equity|Europe|0|2026 H1|The broad equity view moves toward neutral. A preference remains for small and mid caps exposed to German investment.|Tactical
+Amundi|33|emea_equity|Eastern Europe|1|2026 H1|Identifies select opportunities in Eastern Europe within emerging equities.|Subregional view
+Amundi|34|us_corporate|US|0|2026 H1|Strong credit fundamentals and near-historic tight spreads balance out.|Tactical investment-grade credit
+Amundi|34|emu_corporate|Eurozone|1|2026 H1|Defensive balance-sheet management and demand are expected to narrow euro IG spreads.|Tactical investment-grade credit
+BNP|6|us_equity|US|1|2026|Technology earnings and AI spending support equity markets. Concentration leaves valuations exposed.|Broad directional view
+BNP|6|us_corporate|US|1|2026|Easing and healthy corporate fundamentals support credit carry.|Joint developed market credit discussion
+BNP|6|emu_corporate|Eurozone|1|2026|Easing and healthy corporate fundamentals support credit carry.|Joint developed market credit discussion
+BNP|7|europe_equity|Europe|1|2026|European valuations and investment associated with strategic autonomy create selective opportunities.|Broad directional view
+CreditAgricole|42|us_sovereign|US|-1|2026|Persistent inflation and fiscal support are consistent with a higher terminal 10-year yield.|Research coding from stated direction
+CreditAgricole|42|emu_sovereign|Eurozone|-1|2026|The Bund yield and France Italy and Spain spreads are projected to rise.|Research coding from stated direction
+DB|27|us_equity|US|1|2026|The 7500 S&P 500 target indicates further gains relative to the publication-period market.|Research coding from target direction
+DB|27|gold|Global|1|2026|The report projects gold at USD 4500 per ounce.|Research coding from target direction
+DBS|6|us_equity|US|1|2026|AI investment and easier policy support an explicitly constructive US equity view.|DBS CIO qualitative view
+DBS|6|europe_equity|Europe|1|2026|Cyclical leverage earnings recovery and reasonable valuations support gains.|DBS CIO qualitative view
+DBS|6|us_corporate|US|1|2026|DBS prefers quality A and BBB credit and a 5–7 year duration sweet spot.|Joint IG allocation view
+DBS|6|emu_corporate|Eurozone|1|2026|DBS prefers quality A and BBB credit and a 5–7 year duration sweet spot.|Joint IG allocation view
+DBS|6|gold|Global|2|2026|Reserve diversification and policy uncertainty reinforce the long-run uptrend. Physical gold expresses scarcity.|DBS CIO qualitative view
+ING|46|macro|CEE|1|2026|Poland and Czechia grow strongly while Hungary and Romania recover.|Macro view only
+ING|47|macro|CEE|1|2026 upside|Full German stimulus could push regional growth above potential.|Scenario narrative
+ING|53|fx|US vs Eurozone|-1|2026|Mildly bearish USD as Fed policy moves closer to neutral. Hedging costs could fall.|USD view
+ING|56|us_sovereign|US|-1|2026|Supply and term premium are consistent with 10-year yields of roughly 4.25–4.50%.|Direction of rate risk
+Invesco|11|us_equity|US|1|2026|Fiscal and monetary policy should support US equities even with comparatively expensive valuations.|Relative preference for non-US equities
+Invesco|11|europe_equity|Europe|1|2026|More attractive non-US valuations and supportive policy allow broader participation.|Developed Europe within broader non-US view
+Invesco|11|us_corporate|US|1|2026|Higher all-in yields support a modest US preference in IG credit.|Relative allocation view
+Invesco|11|gold|Global|1|2026|Official-sector buying and investment demand support gold.|Directional view
+KKR|56|us_equity|US|1|2026|Constructive in the base case with meaningful downside from AI-capex concentration.|GMAA
+KKR|61|europe_equity|Europe|1|2026|Broader international exposure helps manage US equity concentration as earnings improve elsewhere.|Europe within international discussion
+KKR|61|us_sovereign|US|-1|2026|Term premium and longer-duration credit issuance limit the benefit of policy easing.|Rates narrative
+Mizuhi|7|macro|Global|1|2026|AI demand and fiscal policy sustain growth above 3% in the baseline.|Translated forecast discussion
+Mizuhi|7|macro|Eurozone|1|2026|German infrastructure and defense spending raise growth despite structural constraints.|Translated forecast discussion
+MorningStar|8|fx|US vs Eurozone|-1|2026|Relative valuations and cyclical pressures support diversifying away from USD exposure.|Currency narrative
+MorningStar|4|us_equity|US|-1|2026|Equity concentration gives investors reason to diversify the largest AI exposures.|Concentration call. No aggregate absolute target.
+MorningStar|33|emea_equity|South Africa|1|2026|South Africa offers a selective opportunity within emerging markets.|Country only. Not a regional target.
+UBS|60|us_equity|US|1|2026|The S&P 500 price target implies further gains.|Target direction
+UBS|60|europe_equity|Eurozone|1|2026|The EURO STOXX 50 target implies gains.|Eurozone large caps
+UBS|60|us_sovereign|US|1|2026|US benchmark yield is expected to fall.|Rate direction
+UBS|60|emu_sovereign|Germany|1|2026|The German benchmark yield is expected to fall.|Bund signal only
+Vanguard|4|us_equity|US|-1|medium term|US technology valuations embed unusually demanding expectations, despite solid AI economics.|Horizon extends beyond 2026. Scenario context.
+Vanguard|4|us_sovereign|US|1|medium term|High-quality bonds are attractive as real rates normalize.|Broad bond view. Horizon extends beyond 2026.
+WellsFargo|4|us_equity|US|1|2026|S&P 500 price and earnings targets indicate continued growth.|Tactical 2026 target
+WellsFargo|5|gold|Global|1|2026|The USD 4500–4700 target range exceeds the November reference price.|Tactical 2026 target

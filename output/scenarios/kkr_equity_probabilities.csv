@@ -1,0 +1,4 @@
+scenario,value,probability,source_location,s_and_p_price_return_usd,probability_weighted_price_return_usd
+bear,6030,0.2,"KKR.pdf, PDF p. 56",-0.1191293551,-0.02382587101
+base,7600,0.6,"KKR.pdf, PDF p. 56",0.1102183916,0.06613103499
+bull,8530,0.2,"KKR.pdf, PDF p. 56",0.2460740633,0.04921481265

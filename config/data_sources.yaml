@@ -1,0 +1,27 @@
+spy: {provider: yahoo, ticker: SPY, currency: USD, field: adjusted, required: true}
+ieur: {provider: yahoo, ticker: IEUR, currency: USD, field: adjusted, required: true}
+emea_eur: {provider: msci, ticker: "123163", currency: EUR, field: NETR, required: true}
+emea_usd: {provider: msci, ticker: "123163", currency: USD, field: NETR, required: true}
+ief: {provider: yahoo, ticker: IEF, currency: USD, field: adjusted, required: true}
+lqd: {provider: yahoo, ticker: LQD, currency: USD, field: adjusted, required: true}
+iega: {provider: yahoo, ticker: IEGA.AS, currency: EUR, field: adjusted, required: true}
+ieac: {provider: yahoo, ticker: IEAC.AS, currency: EUR, field: adjusted, required: true}
+iau: {provider: yahoo, ticker: IAU, currency: USD, field: adjusted, required: true}
+eurusd: {provider: yahoo, ticker: EURUSD=X, currency: USD, field: close, required: true}
+sp500: {provider: yahoo, ticker: "^GSPC", currency: USD, field: close, required: true}
+stoxx600: {provider: yahoo, ticker: "^STOXX", currency: EUR, field: close, required: false}
+stoxx50: {provider: yahoo, ticker: "^STOXX50E", currency: EUR, field: close, required: true}
+gold_spot: {provider: yahoo, ticker: XAUUSD=X, currency: USD, field: close, required: false}
+gold_future: {provider: yahoo, ticker: "GC=F", currency: USD, field: close, required: false}
+us10: {provider: fred, ticker: DGS10, currency: USD, field: percent, required: false}
+us7: {provider: fred, ticker: DGS7, currency: USD, field: percent, required: false}
+us2: {provider: fred, ticker: DGS2, currency: USD, field: percent, required: false}
+us1: {provider: fred, ticker: DGS1, currency: USD, field: percent, required: false}
+us10_yahoo: {provider: yahoo, ticker: "^TNX", currency: USD, field: close, required: false}
+us_ig_oas: {provider: fred, ticker: BAMLC0A0CM, currency: USD, field: percent, required: false}
+us_ig_yield: {provider: fred, ticker: BAMLC0A0CMEY, currency: USD, field: percent, required: false}
+eu_ig_oas: {provider: fred, ticker: BAMLHE00EHYIOAS, currency: EUR, field: percent, required: false, note: European high yield context only, excluded from IG model}
+eu10: {provider: ecb, ticker: YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y, currency: EUR, field: percent, required: false}
+eu1: {provider: ecb, ticker: YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_1Y, currency: EUR, field: percent, required: false}
+estr: {provider: ecb, ticker: EST.B.EU000A2X2A25.WT, currency: EUR, field: percent, required: false}
+eurusd_ecb: {provider: ecb, ticker: EXR.D.USD.EUR.SP00.A, currency: USD, field: rate, required: false}

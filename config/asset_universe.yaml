@@ -1,0 +1,63 @@
+us_equity:
+  label: US equity
+  series: spy
+  benchmark: S&P 500
+  proxy: SPDR S&P 500 ETF Trust
+  inception: "1993-01-22"
+  source: https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-sp-500-etf-trust-spy
+  limitation: Large caps. ETF fees and tracking differences.
+europe_equity:
+  label: Europe equity
+  series: ieur
+  benchmark: MSCI Europe IMI
+  proxy: iShares Core MSCI Europe ETF
+  inception: "2014-06-10"
+  source: https://www.ishares.com/us/products/264617/ishares-core-msci-europe-etf
+  limitation: USD trading currency. Underlying developed European currency exposures remain unhedged. Forecast benchmarks differ in coverage.
+emea_equity:
+  label: Emerging EMEA equity
+  series: emea_eur
+  benchmark: MSCI Emerging Markets EMEA Net Total Return in EUR
+  proxy: Direct regional benchmark
+  source: https://www.msci.com/www/index-factsheets/msci-emerging-markets-emea/07413631
+  limitation: Net dividend reinvestment. Emerging EMEA only. Historical index composition changes and index performance excludes implementation costs.
+us_sovereign:
+  label: US sovereign bonds
+  series: ief
+  benchmark: ICE US Treasury 7–10 Year Bond Index
+  proxy: iShares 7–10 Year Treasury Bond ETF
+  inception: "2002-07-22"
+  source: https://www.ishares.com/us/products/239456/IEF
+  limitation: Intermediate duration proxy for the sovereign sleeve. ETF expenses and tracking differences.
+us_corporate:
+  label: US IG corporate bonds
+  series: lqd
+  benchmark: Markit iBoxx USD Liquid Investment Grade Index
+  proxy: iShares iBoxx USD Investment Grade Corporate Bond ETF
+  inception: "2002-07-22"
+  source: https://www.ishares.com/us/products/239566/LQD
+  limitation: Liquid USD investment-grade segment. ETF and index duration and spread composition can differ.
+emu_sovereign:
+  label: EMU sovereign bonds
+  series: iega
+  benchmark: Bloomberg Euro Treasury Bond Index
+  proxy: iShares Core € Govt Bond UCITS ETF
+  inception: "2009-04-17"
+  source: https://www.ishares.com/ch/individual/en/products/251740/ishares-euro-government-bond-ucits-etf
+  limitation: Broad EMU credit mix. Bund forecast is a rate factor, with separate sovereign spread sensitivity.
+emu_corporate:
+  label: EMU IG corporate bonds
+  series: ieac
+  benchmark: Bloomberg Euro Corporate Index
+  proxy: iShares Core € Corp Bond UCITS ETF
+  inception: "2009-03-06"
+  source: https://www.ishares.com/uk/individual/en/products/251726/ishares-core-euro-corporate-bond-ucits-etf
+  limitation: EUR-denominated issue universe includes some non-EMU issuers. Shorter duration than the Bund forecast tenor.
+gold:
+  label: Gold
+  series: iau
+  benchmark: Physical gold in USD
+  proxy: iShares Gold Trust
+  inception: "2005-01-21"
+  source: https://www.ishares.com/us/products/239561/ishares-gold-trust-fund
+  limitation: Fund fee drag and trading versus benchmark pricing differences.

@@ -1,0 +1,15 @@
+# Research audit
+
+The original pipeline produced a valid long-only allocation and eight interpretable charts. It used the same reference mandate as this study. The original weights and model estimates are preserved in [the preliminary snapshot](preliminary_portfolio.csv). The original final portfolio was a 75/25 blend of the robust solution and the reference. The blend preserved feasibility but gave no guarantee of classical mean–variance efficiency.
+
+| Area | Finding and treatment |
+|---|---|
+| Institutional sources | The curated records use physical PDF pages, dated publisher evidence and one comparable value per institution and series. The ING and KKR local editions have later regeneration metadata. Their selected dated content is attributed to the original releases. Public readers can audit the source register and derived records, subject to publisher access and edition differences. |
+| Expected returns | The equity, rate, credit, gold and FX bridges are retained. The DBS EMEA input is one earnings observation with an unidentified regional basket and quote currency. The baseline uses unchanged forward valuation and an assumed dividend. The expanded analysis varies earnings, terminal valuation, dividend and FX separately. |
+| Bonds | Static duration, convexity and spread-duration inputs are approximations. The corporate bridge uses sparse spread coverage and assumes a flat spread for rate-only forecasts. The EUR IG carry observation is older than the cutoff. Duration and spread sensitivities quantify the dependence. |
+| Historical data | Adjusted-close ETF proxies and a net-total-return index support a consistent EUR calculation. USD quotes are divided by USD per EUR exactly once. Native EUR series retain their currency denomination. Non-synchronous closes, revised historical data and ETF tracking matter. |
+| Optimization | Verify each portfolio's feasibility. Build the upper frontier from constrained minimum-variance problems. Compare the robust utility of frontier points with the minimum-variance portfolio achieving the preliminary expected return. Check the revised allocation against both a direct variance minimization and a feasible higher-return target. |
+| Scenarios | The original macro cases remain traceable to the curated ledger. Their returns are conditional, often with offsetting gold or dollar moves. Additional joint stresses use explicit hypothetical shocks and carry no probabilities. |
+| Empirical design | Fixed-weight replay describes historical exposure to the chosen allocation. The historical walk-forward study fits generic allocations with data available by each rebalance. The separately cached 2026 holdout consumes a checksummed freeze. |
+
+The [calculation audit](../output/tables/calculation_audit.csv) reconciles forecasts, portfolio weights, Euler risk contributions and scenario totals. It uses independent linear programs to check the frontier and monetary holdings to verify net returns, trading costs and linked contributions. It also reproduces simulation totals and compares simulated Gaussian means with their analytical counterparts.

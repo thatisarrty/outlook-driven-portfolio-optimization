@@ -1,0 +1,491 @@
+{
+  "sha256": "a6f9cacb7f910eed9a3582ad7a6f9947b704d752cf0f2f567a9c3c679a103303",
+  "portfolio": {
+    "version": 1,
+    "cutoff": "2025-12-31",
+    "forecast_end": "2026-12-31",
+    "history_end": "2025-12-31",
+    "base_currency": "EUR",
+    "assets": [
+      "us_equity",
+      "europe_equity",
+      "emea_equity",
+      "us_sovereign",
+      "us_corporate",
+      "emu_sovereign",
+      "emu_corporate",
+      "gold"
+    ],
+    "weights": {
+      "Reference": {
+        "us_equity": 0.25,
+        "europe_equity": 0.15,
+        "emea_equity": 0.1,
+        "us_sovereign": 0.1,
+        "us_corporate": 0.1,
+        "emu_sovereign": 0.1,
+        "emu_corporate": 0.1,
+        "gold": 0.1
+      },
+      "Minimum variance": {
+        "us_equity": 0.14227423659520055,
+        "europe_equity": 0.11724590639060932,
+        "emea_equity": 0.1404798570141903,
+        "us_sovereign": 0.10000000000000013,
+        "us_corporate": 0.05,
+        "emu_sovereign": 0.19999999999999998,
+        "emu_corporate": 0.19999999999999996,
+        "gold": 0.05
+      },
+      "Maximum return": {
+        "us_equity": 0.3500000000000001,
+        "europe_equity": 0.1,
+        "emea_equity": 0.25,
+        "us_sovereign": 0.05,
+        "us_corporate": 0.09999999999999998,
+        "emu_sovereign": 0.05,
+        "emu_corporate": 0.05,
+        "gold": 0.05
+      },
+      "Maximum Sharpe": {
+        "us_equity": 0.11986273602869217,
+        "europe_equity": 0.1,
+        "emea_equity": 0.25,
+        "us_sovereign": 0.1391522605465937,
+        "us_corporate": 0.05,
+        "emu_sovereign": 0.19229368071871356,
+        "emu_corporate": 0.05,
+        "gold": 0.09869132270600058
+      },
+      "Robust": {
+        "us_equity": 0.38136955453823806,
+        "europe_equity": 0.10000000000000002,
+        "emea_equity": 0.21863044546176186,
+        "us_sovereign": 0.09999999999999996,
+        "us_corporate": 0.050000000000000024,
+        "emu_sovereign": 0.05000000000000002,
+        "emu_corporate": 0.05000000000000001,
+        "gold": 0.05
+      },
+      "Preliminary": {
+        "us_equity": 0.3485271659,
+        "europe_equity": 0.1125,
+        "emea_equity": 0.1889728341,
+        "us_sovereign": 0.1,
+        "us_corporate": 0.0625,
+        "emu_sovereign": 0.0625,
+        "emu_corporate": 0.0625,
+        "gold": 0.0625
+      },
+      "Matched preliminary return": {
+        "us_equity": 0.2384582348642593,
+        "europe_equity": 0.1,
+        "emea_equity": 0.24999999999999997,
+        "us_sovereign": 0.12142385983117954,
+        "us_corporate": 0.05000000000000001,
+        "emu_sovereign": 0.050000000000000024,
+        "emu_corporate": 0.05000000000000003,
+        "gold": 0.14011790530456117
+      },
+      "Final": {
+        "us_equity": 0.3499999961575104,
+        "europe_equity": 0.1,
+        "emea_equity": 0.25,
+        "us_sovereign": 0.1000000000000001,
+        "us_corporate": 0.05,
+        "emu_sovereign": 0.05000000000000002,
+        "emu_corporate": 0.05000000000000002,
+        "gold": 0.050000003842489434
+      }
+    },
+    "expected_returns": {
+      "us_equity": 0.1293514677255313,
+      "europe_equity": 0.09966260255643775,
+      "emea_equity": 0.17695833333333333,
+      "us_sovereign": 0.04506962547676285,
+      "us_corporate": 0.05273202135416677,
+      "emu_sovereign": 0.03535675000000003,
+      "emu_corporate": 0.032253125000000014,
+      "gold": 0.06728863774104199
+    },
+    "covariance": {
+      "us_equity": {
+        "us_equity": 0.027983875228809643,
+        "europe_equity": 0.02234804762019769,
+        "emea_equity": 0.015957406812394898,
+        "us_sovereign": 0.0016266583307096075,
+        "us_corporate": 0.00809103365577704,
+        "emu_sovereign": 0.0009604467921507066,
+        "emu_corporate": 0.0028667318124618725,
+        "gold": 0.0024070897654680807
+      },
+      "europe_equity": {
+        "us_equity": 0.02234804762019769,
+        "europe_equity": 0.028664908958969212,
+        "emea_equity": 0.018332433471331212,
+        "us_sovereign": -0.000484320116004281,
+        "us_corporate": 0.006667742241929996,
+        "emu_sovereign": 0.0006919068688998771,
+        "emu_corporate": 0.0031763681982052714,
+        "gold": 0.0024392162961860645
+      },
+      "emea_equity": {
+        "us_equity": 0.015957406812394898,
+        "europe_equity": 0.018332433471331212,
+        "emea_equity": 0.034434223171619906,
+        "us_sovereign": -0.0005010819516622873,
+        "us_corporate": 0.004327661332272283,
+        "emu_sovereign": 0.0006055978659103129,
+        "emu_corporate": 0.0027389569769722165,
+        "gold": 0.0040813934577110704
+      },
+      "us_sovereign": {
+        "us_equity": 0.0016266583307096075,
+        "europe_equity": -0.000484320116004281,
+        "emea_equity": -0.0005010819516622873,
+        "us_sovereign": 0.00915180449818152,
+        "us_corporate": 0.006526552982146216,
+        "emu_sovereign": 0.0022485048504901537,
+        "emu_corporate": 0.0006312572840571371,
+        "gold": 0.004713585476806756
+      },
+      "us_corporate": {
+        "us_equity": 0.00809103365577704,
+        "europe_equity": 0.006667742241929996,
+        "emea_equity": 0.004327661332272283,
+        "us_sovereign": 0.006526552982146216,
+        "us_corporate": 0.011333270965764381,
+        "emu_sovereign": 0.002424107370629404,
+        "emu_corporate": 0.0023373974314076255,
+        "gold": 0.004860864136693549
+      },
+      "emu_sovereign": {
+        "us_equity": 0.0009604467921507066,
+        "europe_equity": 0.0006919068688998771,
+        "emea_equity": 0.0006055978659103129,
+        "us_sovereign": 0.0022485048504901537,
+        "us_corporate": 0.002424107370629404,
+        "emu_sovereign": 0.003168898139763239,
+        "emu_corporate": 0.0013980789966555743,
+        "gold": 0.0015535863561745669
+      },
+      "emu_corporate": {
+        "us_equity": 0.0028667318124618725,
+        "europe_equity": 0.0031763681982052714,
+        "emea_equity": 0.0027389569769722165,
+        "us_sovereign": 0.0006312572840571371,
+        "us_corporate": 0.0023373974314076255,
+        "emu_sovereign": 0.0013980789966555743,
+        "emu_corporate": 0.0022777010172879194,
+        "gold": 0.0008849466153595469
+      },
+      "gold": {
+        "us_equity": 0.0024070897654680807,
+        "europe_equity": 0.0024392162961860645,
+        "emea_equity": 0.0040813934577110704,
+        "us_sovereign": 0.004713585476806756,
+        "us_corporate": 0.004860864136693549,
+        "emu_sovereign": 0.0015535863561745669,
+        "emu_corporate": 0.0008849466153595469,
+        "gold": 0.019492426704369462
+      }
+    },
+    "uncertainty": {
+      "us_equity": 0.035,
+      "europe_equity": 0.043176709692921325,
+      "emea_equity": 0.09,
+      "us_sovereign": 0.028408605608332256,
+      "us_corporate": 0.03,
+      "emu_sovereign": 0.025,
+      "emu_corporate": 0.025,
+      "gold": 0.07222851562432794
+    },
+    "risk_free": 0.020236899355,
+    "settings": {
+      "cutoff": "2025-12-31",
+      "history_start": "2015-01-01",
+      "forecast_end": "2026-12-31",
+      "base_currency": "EUR",
+      "seed": 202612,
+      "paths": 50000,
+      "forecast_perturbations": 250,
+      "risk_aversion": 4.0,
+      "uncertainty_aversion": 1.0,
+      "reference_blend": 0.25,
+      "frontier_points": 41,
+      "lookback_weeks": 156,
+      "transaction_cost_bps": 10,
+      "cost_sensitivity_bps": [
+        0,
+        5,
+        10,
+        25
+      ],
+      "simulation_block_weeks": 4,
+      "student_t_df": 5
+    },
+    "constraints": {
+      "assets": {
+        "us_equity": [
+          0.1,
+          0.5
+        ],
+        "europe_equity": [
+          0.1,
+          0.35
+        ],
+        "emea_equity": [
+          0.05,
+          0.25
+        ],
+        "us_sovereign": [
+          0.05,
+          0.2
+        ],
+        "us_corporate": [
+          0.05,
+          0.2
+        ],
+        "emu_sovereign": [
+          0.05,
+          0.2
+        ],
+        "emu_corporate": [
+          0.05,
+          0.2
+        ],
+        "gold": [
+          0.05,
+          0.15
+        ]
+      },
+      "groups": {
+        "Equities": {
+          "assets": [
+            "us_equity",
+            "europe_equity",
+            "emea_equity"
+          ],
+          "limits": [
+            0.4,
+            0.7
+          ]
+        },
+        "Bonds": {
+          "assets": [
+            "us_sovereign",
+            "us_corporate",
+            "emu_sovereign",
+            "emu_corporate"
+          ],
+          "limits": [
+            0.25,
+            0.55
+          ]
+        },
+        "Gold": {
+          "assets": [
+            "gold"
+          ],
+          "limits": [
+            0.05,
+            0.15
+          ]
+        }
+      },
+      "reference": [
+        0.25,
+        0.15,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ]
+    },
+    "universe": {
+      "us_equity": {
+        "label": "US equity",
+        "series": "spy",
+        "benchmark": "S&P 500",
+        "proxy": "SPDR S&P 500 ETF Trust",
+        "inception": "1993-01-22",
+        "source": "https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-sp-500-etf-trust-spy",
+        "limitation": "Large caps. ETF fees and tracking differences."
+      },
+      "europe_equity": {
+        "label": "Europe equity",
+        "series": "ieur",
+        "benchmark": "MSCI Europe IMI",
+        "proxy": "iShares Core MSCI Europe ETF",
+        "inception": "2014-06-10",
+        "source": "https://www.ishares.com/us/products/264617/ishares-core-msci-europe-etf",
+        "limitation": "USD trading currency. Underlying developed European currency exposures remain unhedged. Forecast benchmarks differ in coverage."
+      },
+      "emea_equity": {
+        "label": "Emerging EMEA equity",
+        "series": "emea_eur",
+        "benchmark": "MSCI Emerging Markets EMEA Net Total Return in EUR",
+        "proxy": "Direct regional benchmark",
+        "source": "https://www.msci.com/www/index-factsheets/msci-emerging-markets-emea/07413631",
+        "limitation": "Net dividend reinvestment. Emerging EMEA only. Historical index composition changes and index performance excludes implementation costs."
+      },
+      "us_sovereign": {
+        "label": "US sovereign bonds",
+        "series": "ief",
+        "benchmark": "ICE US Treasury 7\u201310 Year Bond Index",
+        "proxy": "iShares 7\u201310 Year Treasury Bond ETF",
+        "inception": "2002-07-22",
+        "source": "https://www.ishares.com/us/products/239456/IEF",
+        "limitation": "Intermediate duration proxy for the sovereign sleeve. ETF expenses and tracking differences."
+      },
+      "us_corporate": {
+        "label": "US IG corporate bonds",
+        "series": "lqd",
+        "benchmark": "Markit iBoxx USD Liquid Investment Grade Index",
+        "proxy": "iShares iBoxx USD Investment Grade Corporate Bond ETF",
+        "inception": "2002-07-22",
+        "source": "https://www.ishares.com/us/products/239566/LQD",
+        "limitation": "Liquid USD investment-grade segment. ETF and index duration and spread composition can differ."
+      },
+      "emu_sovereign": {
+        "label": "EMU sovereign bonds",
+        "series": "iega",
+        "benchmark": "Bloomberg Euro Treasury Bond Index",
+        "proxy": "iShares Core \u20ac Govt Bond UCITS ETF",
+        "inception": "2009-04-17",
+        "source": "https://www.ishares.com/ch/individual/en/products/251740/ishares-euro-government-bond-ucits-etf",
+        "limitation": "Broad EMU credit mix. Bund forecast is a rate factor, with separate sovereign spread sensitivity."
+      },
+      "emu_corporate": {
+        "label": "EMU IG corporate bonds",
+        "series": "ieac",
+        "benchmark": "Bloomberg Euro Corporate Index",
+        "proxy": "iShares Core \u20ac Corp Bond UCITS ETF",
+        "inception": "2009-03-06",
+        "source": "https://www.ishares.com/uk/individual/en/products/251726/ishares-core-euro-corporate-bond-ucits-etf",
+        "limitation": "EUR-denominated issue universe includes some non-EMU issuers. Shorter duration than the Bund forecast tenor."
+      },
+      "gold": {
+        "label": "Gold",
+        "series": "iau",
+        "benchmark": "Physical gold in USD",
+        "proxy": "iShares Gold Trust",
+        "inception": "2005-01-21",
+        "source": "https://www.ishares.com/us/products/239561/ishares-gold-trust-fund",
+        "limitation": "Fund fee drag and trading versus benchmark pricing differences."
+      }
+    },
+    "series": {
+      "emea_eur": {
+        "provider": "msci",
+        "ticker": "123163",
+        "currency": "EUR",
+        "field": "NETR",
+        "required": true
+      },
+      "eurusd": {
+        "provider": "yahoo",
+        "ticker": "EURUSD=X",
+        "currency": "USD",
+        "field": "close",
+        "required": true
+      },
+      "iau": {
+        "provider": "yahoo",
+        "ticker": "IAU",
+        "currency": "USD",
+        "field": "adjusted",
+        "required": true
+      },
+      "ieac": {
+        "provider": "yahoo",
+        "ticker": "IEAC.AS",
+        "currency": "EUR",
+        "field": "adjusted",
+        "required": true
+      },
+      "ief": {
+        "provider": "yahoo",
+        "ticker": "IEF",
+        "currency": "USD",
+        "field": "adjusted",
+        "required": true
+      },
+      "iega": {
+        "provider": "yahoo",
+        "ticker": "IEGA.AS",
+        "currency": "EUR",
+        "field": "adjusted",
+        "required": true
+      },
+      "ieur": {
+        "provider": "yahoo",
+        "ticker": "IEUR",
+        "currency": "USD",
+        "field": "adjusted",
+        "required": true
+      },
+      "lqd": {
+        "provider": "yahoo",
+        "ticker": "LQD",
+        "currency": "USD",
+        "field": "adjusted",
+        "required": true
+      },
+      "spy": {
+        "provider": "yahoo",
+        "ticker": "SPY",
+        "currency": "USD",
+        "field": "adjusted",
+        "required": true
+      }
+    },
+    "historical_series_hashes": {
+      "spy": "35a1775a80836f1abbf268f9a001d8e8d3acf5b02f27182ccb4c66dd4c4c0827",
+      "ieur": "b33ae98ed3dce513181299bb676e7b48a788bed78b6fc697f76f8b9b1ec0f3dc",
+      "emea_eur": "40b422918f85fafb2b4233b65c1dd7d693030018dab1e232261da0e1c45dc340",
+      "emea_usd": "6091408b0f4f4d9df1a8712582f2f150c6124ee22eb35e315252b23ee2c68c38",
+      "ief": "d8c941d392a6dafe2d9a21fa1f44105dd1779d50c5d88f09c9a6a6bd7aa63e64",
+      "lqd": "121800133a68c71a8f94395190abc5262a06a76e4e6661f60cc5a8bd06edf044",
+      "iega": "545ec54270eb44ac143116184cc42ecff8ef24add687bd00aa173fc4df4755e7",
+      "ieac": "60d64ff9fa5fd0337881651557ac3d23b8c0a2ed43c0aec7c030bb26444d3606",
+      "iau": "705a548fdf9a5e9f53b47762f9bc5d6a6f1ea2031446b79d00aff9ad064a6202",
+      "eurusd": "95bce9c3f6a7300d79adf517b72f095b2c3cff886a0d5f400ae8500f0d98ecc1",
+      "sp500": "96db080b6800626839c2939ceec8ed3bcdd5be28803867b552d89207a55c7cb9",
+      "stoxx600": "120501fa61bab473fc293f6f5cb2a65b511c98d1120da5c719ab8b8194ca0b33",
+      "stoxx50": "5f33837d91099f91ccd0ead559a6c8f1bb642cf8ba59648c9de74ecd3246798d",
+      "gold_future": "06690c132de66827979a8491694d1aa6f83ad277948aa9cbcc24ace06072c301",
+      "us10_yahoo": "d917e33e63565f5a5646d6a502d325a91b78ae86da17d889363c8ff820fc5bf0",
+      "eu10": "6428e6b05791d1056e1415eecd71b9cc35b02fee232febdd32a8c57fa57f6635",
+      "eu1": "55168a9d0fe474758c6686adc8e8934e45066c9ce8fd2fd8a23401fab30c3fed",
+      "estr": "66580ad067f8ff1f3c93511d95f6a5a54ac1e1a5052fcef22f1d25cd65047c1d"
+    },
+    "research_config_hashes": {
+      "config/asset_universe.yaml": "0fcbe4a299be7ae26c87b640ac75b18e4dd0816de836250b01f16ef187330f3d",
+      "config/constraints.yaml": "7f96729b84a2580eaf4e34c5b36698ed87d26955d110c122e62c399681febdc7",
+      "config/data_sources.yaml": "6694a120aefc6690d0e53da227c624a386c7f3d679467057329d12a4321fb4b8",
+      "config/model_inputs.yaml": "76f8832ce547f6df0e1b7e66ea098a09fd6a2f3c988f7d2a9a065853efbad251",
+      "config/scenarios.yaml": "ebf09e3b12fc6b3d3f92ce794714247b95d972de4e8f4887a6763e849a4dbda4",
+      "config/settings.yaml": "7e60aa88b423ca77dfe293be29f1b018861dec0373b19e437f0e8ea27a6b6122",
+      "research/forecasts.psv": "76d43af942e5ca710dcb471f3787ff48c1a67d9b484c47ccd839186e035d935b",
+      "research/scenario_forecasts.psv": "1e8e87bc8147d34eb2ea07fe9f69e85f0673cb50dd9de9e06364ba3836dc7838",
+      "research/views.psv": "d944eb02c36d4d74f32dc4132487df1fe5d67280a171def3a071230a0083fde5",
+      "research/source_register.csv": "dc919f983bd5cdb65371f0031001dbe5b30b347d7d3d7656b33e16a06458a746",
+      "research/preliminary_portfolio.csv": "f8a8fe20fe295b76084585a1388d1b7933bd29e7e8b27b96c510ae3c018790fe"
+    },
+    "efficiency": {
+      "equal_return_variance_gap": 0.0,
+      "higher_return_step": 1e-05,
+      "higher_return_variance_increase": 1.1142653642567599e-05
+    },
+    "model": "Maximum robust mean-variance utility along the constrained classical upper frontier",
+    "rebalancing": {
+      "primary": "month_end",
+      "secondary": "buy_and_hold",
+      "cost_bps": 10,
+      "initial_trade_charged": false
+    }
+  }
+}
